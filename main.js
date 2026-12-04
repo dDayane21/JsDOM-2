@@ -8,8 +8,8 @@ let date = new Date()
 let formatDate = date.toLocaleDateString()
 
 
-    if(input.value == `` && text.value == ``){
-        alert(`i campi sono vuoti, non puoi creare il tuo articolo`)
+    if(input.value == `` || text.value == ``){
+        alert(`Compila tutti i campi per creare il tuo articolo.`)
     }else{
         let div = document.createElement('div')
         div.style.backgroundColor = `#0A3642`
